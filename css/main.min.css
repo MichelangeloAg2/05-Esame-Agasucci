@@ -1,0 +1,59 @@
+html,
+body {
+    height: 100%;
+    background-color: #565555;
+    color: #fff;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif
+}
+
+.btn-primary {
+    background: #ff4fa3;
+    color: #fff;
+    padding: 10px 20px;
+    border: none
+}
+
+.btn-primary:hover {
+    background: #e0438f;
+    color: #fff
+}
+
+#wrapper {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-image: url("../immagini/index.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center
+}
+
+.logo-codex {
+    max-width: 120px;
+    height: auto
+}
+
+.push,
+.footer {
+    height: 30px
+}
+
+footer {
+    background-color: #212121;
+    color: #fff
+}
+
+footer a {
+    color: #fff;
+    text-decoration: none
+}
+
+footer a:hover {
+    text-decoration: underline
+}
+
+#row,
+.row {
+    color: #929090
+}

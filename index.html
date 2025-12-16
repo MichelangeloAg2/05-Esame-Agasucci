@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"></script>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/main.min.css">
+    <link rel="stylesheet" href="css/index.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <!--JS-->
+    <script src="js/register.js" defer></script>
+
+    <title>CodeX - Registrazione</title>
+</head>
+
+<body>
+
+    <div id="wrapper">
+
+        <!-- HEADER -->
+        <header class="bg-dark mb-4">
+            <nav class="navbar navbar-expand-lg bg-dark navbar-dark">
+                <div class="container-fluid">
+
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse" id="navbarNav">
+
+                        <a class="navbar-brand" href="#">
+                            <img src="immagini/logocode.png" alt="Logo" width="140">
+                        </a>
+
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Pagina Iniziale</a>
+                            </li>
+                        </ul>
+
+                        <button type="button" class="btn btn-primary" data-bs-toggle="modal"
+                            data-bs-target="#loginModal">
+                            Accedi
+                        </button>
+
+                        <!-- MODAL LOGIN -->
+                        <div class="modal fade" id="loginModal" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog">
+                                <div class="modal-content">
+
+                                    <div class="modal-header">
+                                        <h5 class="modal-title">Accedi all'area riservata</h5>
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                                    </div>
+
+                                    <div class="modal-body">
+                                        <form>
+                                            <div class="mb-3">
+                                                <label for="loginEmail" class="form-label">Email</label>
+                                                <input type="email" class="form-control" id="loginEmail">
+                                            </div>
+
+                                            <div class="mb-3">
+                                                <label for="loginPassword" class="form-label">Password</label>
+                                                <input type="password" class="form-control" id="loginPassword">
+                                            </div>
+
+                                            <div class="form-check mb-3">
+                                                <input type="checkbox" class="form-check-input" id="loginRemember">
+                                                <label class="form-check-label" for="loginRemember">
+                                                    Resta connesso!
+                                                </label>
+                                            </div>
+                                        </form>
+                                    </div>
+
+                                    <div class="modal-footer">
+                                        <button type="button" class="btn btn-primary">Accedi</button>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                        <!-- END MODAL -->
+
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <!-- MAIN -->
+        <main class="flex-grow-1">
+
+            <section id="registrazione" class="container my-5">
+
+                <div class="registration-wrapper">
+
+                    <div class="step-container">
+
+                        <!-- STEP 1 -->
+                        <div class="step-card active" id="step1">
+                            <form id="formStep1" class="needs-validation" novalidate>
+
+                                <div class="mb-3">
+                                    <label for="regEmail" class="form-label">Email</label>
+                                    <input type="email" class="form-control" id="regEmail" required>
+                                    <div class="invalid-feedback">Inserisci una email valida.</div>
+                                </div>
+
+                                <div class="form-check mb-3">
+                                    <input type="checkbox" class="form-check-input" id="regTerms" required>
+                                    <label class="form-check-label" for="regTerms">Accetta i Termini e
+                                        condizioni</label>
+                                    <div class="invalid-feedback">È necessario accettare i termini.</div>
+                                </div>
+
+                                <button type="button" class="btn btn-primary w-100 next-step" data-next="2">
+                                    Prosegui
+                                </button>
+                            </form>
+                        </div>
+
+                        <!-- STEP 2 -->
+                        <div class="step-card" id="step2">
+
+                            <form id="formStep2" class="row g-3 needs-validation" novalidate>
+
+                                <div class="col-md-6">
+                                    <label for="regNome" class="form-label">Nome</label>
+                                    <input type="text" class="form-control" id="regNome" required>
+                                    <div class="invalid-feedback">Inserisci il nome.</div>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <label for="regCognome" class="form-label">Cognome</label>
+                                    <input type="text" class="form-control" id="regCognome" required>
+                                    <div class="invalid-feedback">Inserisci il cognome.</div>
+                                </div>
+
+                                <div class="col-12">
+                                    <label for="regIndirizzo" class="form-label">Indirizzo</label>
+                                    <input type="text" class="form-control" id="regIndirizzo" required>
+                                    <div class="invalid-feedback">Inserisci l'indirizzo.</div>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <label for="regCitta" class="form-label">Città</label>
+                                    <input type="text" class="form-control" id="regCitta" required>
+                                    <div class="invalid-feedback">Inserisci la città.</div>
+                                </div>
+
+                                <div class="col-md-4">
+                                    <label for="regPaese" class="form-label">Paese</label>
+                                    <select id="regPaese" class="form-select" required>
+                                        <option value="">Scegli...</option>
+                                        <option value="Italia">Italia</option>
+                                    </select>
+                                    <div class="invalid-feedback">Seleziona un paese.</div>
+                                </div>
+
+                                <div class="col-md-2">
+                                    <label for="regCAP" class="form-label">CAP</label>
+                                    <input type="text" class="form-control" id="regCAP" required>
+                                    <div class="invalid-feedback">Inserisci il CAP.</div>
+                                </div>
+
+                                <div class="col-12 d-flex justify-content-between mt-3">
+                                    <button type="button" class="btn btn-secondary prev-step"
+                                        data-prev="1">Indietro</button>
+                                    <button type="button" class="btn btn-primary next-step"
+                                        data-next="3">Avanti</button>
+                                </div>
+
+                            </form>
+
+                        </div>
+
+                        <!-- STEP 3 -->
+                        <div class="step-card" id="step3">
+
+                            <form id="formStep3" class="row g-3 needs-validation" novalidate>
+
+                                <div class="col-md-6">
+                                    <label for="regPassword" class="form-label">Password</label>
+                                    <input type="password" class="form-control" id="regPassword" minlength="8" required>
+                                    <div class="invalid-feedback">La password non è valida.</div>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <label for="regPassword2" class="form-label">Ripeti Password</label>
+                                    <input type="password" class="form-control" id="regPassword2" required>
+                                    <div class="invalid-feedback">Le password non coincidono.</div>
+                                </div>
+
+                                <div class="col-12 d-flex justify-content-between mt-3">
+                                    <button type="button" class="btn btn-secondary prev-step"
+                                        data-prev="2">Indietro</button>
+                                    <button type="submit" class="btn btn-success">Registrati</button>
+                                </div>
+
+                            </form>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+        </main>
+
+        <!-- FOOTER -->
+        <footer class="bg-dark text-white text-center py-3 mt-auto">
+            <div class="container">
+                <div class="row">
+                    <div class="col">F.A.Q<br>Privacy<br>Termini<br>Cookies</div>
+                    <div class="col">Contattaci<br>Lavora con noi<br>Info su CodeX</div>
+                    <div class="col">
+                        Seguici:<br>
+                        <i style="font-size:24px" class="fa">&#xf09a;</i> Facebook<br>
+                        <i style="font-size:24px" class="fa">&#xf099;</i> Twitter<br>
+                        <i style="font-size:24px" class="fa">&#xf16d;</i> Instagram<br>
+
+                    </div>
+                </div>
+                <p class="mt-2">© 2025 CodeX. Tutti i diritti riservati.</p>
+            </div>
+        </footer>
+
+    </div>
+
+</body>
+
+</html>

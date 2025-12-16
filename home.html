@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>CodeX-Home</title>
+    <!--Bootstrap-->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+        integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+        crossorigin="anonymous"></script>
+
+    <!--CSS-->
+    <link rel="stylesheet" href="css/main.min.css">
+    <link rel="stylesheet" href="css/cards.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<body>
+    <header class="bg-dark">
+        <nav class="navbar navbar-expand-lg bg-dark navbar-dark">
+            <div class="container-fluid">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarTogglerDemo01">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarTogglerDemo01">
+                    <a class="navbar-brand" href="#">
+                        <img src="immagini/logocode.png" alt="Logo" width="160" class="d-inline-block align-text-top">
+                    </a>
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="#" title="Vai alla pagina dei Film">Film</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#" title="Vai alla pagina delle Serie TV">Serie TV</a>
+                        </li>
+                        <li class="nav-item">
+                            <ul class="navbar-nav">
+                                <li class="d-flex dropdown">
+                                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                        title="Categorie">Categorie</a>
+                                    <ul class="dropdown-menu dropdown-menu-dark">
+                                        <li><a class="dropdown-item" href="#"
+                                                title="Vai alla Categoria Horror">Horror</a>
+                                        </li>
+                                        <li><a class="dropdown-item" href="#"
+                                                title="Vai alla Categoria Fantasy">Fantasy</a>
+                                        </li>
+                                        <li><a class="dropdown-item" href="#"
+                                                title="Vai alla Categoria Fantascienza">Fantascienza</a>
+                                        </li>
+                                        <li><a class="dropdown-item" href="#"
+                                                title="Vai alla Categoria Drammatico">Drammattico</a>
+                                        </li>
+                                        <li><a class="dropdown-item" href="#"
+                                                title="Vai alla Categoria Comico">Comico</a>
+                                        </li>
+                                        <li><a class="dropdown-item" href="#"
+                                                title="Vai alla Categoria Documentario">Documentario</a>
+                                        </li>
+                                        <li><a class="dropdown-item" href="#"
+                                                title="Vai alla Categoria Animazione">Animazione</a>
+                                        </li>
+                                    </ul>
+
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <ul class="d-flex navbar-nav">
+                        <li class="d-flex dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                title="Profilo" style="font-size: 24px;"><i class="fa fa-user"></i> Profilo</a>
+                            <ul class="dropdown-menu dropdown-menu-end dropdown-menu-dark">
+                                <li><a class="dropdown-item" href="#" title="Vai ai Dati Personali">Dati Personali</a>
+                                </li>
+                                <li><a class="dropdown-item" href="#"
+                                        title="Vai ala pagina per Modificare la Passowrd">Modifica
+                                        Password</a></li>
+                                <li><a class="dropdown-item" href="#" title="Vai alla pagina dei Crediti">Crediti</a>
+                                </li>
+                            </ul>
+
+                        </li>
+                    </ul>
+
+
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section>
+        <div id="carouselExampleCaptions" class="carousel slide">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0"
+                    class="active"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="3"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="4"></button>
+            </div>
+
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="immagini/coverfilm1.png" class="d-block w-100" alt="L'Esploratore">
+                    <div class="carousel-caption d-none d-lg-block">
+                        <h5>"Non lasciarti catturare dal vento"</h5>
+                        <p>Vivi l'avventura. Senti la foresta. Sopravvivi a ciò che non conosci.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="immagini/coverfilm2.png" class="d-block w-100" alt="La Spia">
+                    <div class="carousel-caption d-none d-lg-block">
+                        <h5 style="color: #a16868;">"Tutti ci osservano. Il segreto dell'invisibilità? Essere come loro
+                            vogliono."</h5>
+                        <p style="color: #a16868;">In un mondo in cui non ci si può più nascondere, Pippo Calippo cerca
+                            l'invisibilità e la
+                            trova. Ma, riuscirà a non farsi vedere dai suoi nemici?</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="immagini/coverfilm3.png" class="d-block w-100" alt="Il Templio sul Fiume">
+                    <div class="carousel-caption d-none d-lg-block">
+                        <h5>"Il suono delle acque. Il ritmo del mondo"</h5>
+                        <p>Scopri il mondo, attraverso i suoi suoni. Le sue immagini. I suoi pensieri.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="immagini/COVERFILM4.png" class="d-block w-100" alt="Cactus Assassini">
+                    <div class="carousel-caption d-none d-lg-block">
+                        <h5 style="color: black;">"Le spine pungono.. Ma loro di più!"</h5>
+                        <p>Dimmi, ti piace il rosso?</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="immagini/coverfilm5.png" class="d-block w-100" alt="Tip e Tap">
+                    <div class="carousel-caption d-none d-lg-block">
+                        <h5>"Giochiamo ancora, Tap!"</h5>
+                        <p>Le avventure di due amici, che scoprono cosa vuol dire essere grandi!</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Precedente</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Successivo</span>
+            </button>
+        </div>
+    </section>
+
+    <main>
+        <section id="continuaaguardare">
+            <h2 class="m-3">Continua a guardare...</h2>
+            <div class="row p-2 g-lg-5 g-3">
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="card">
+                        <img src="immagini/poster-film1.png" class="card-img-top" alt="L'Esploratore">
+                        <div class="card-body">
+                            <h5 class="card-title">L'Esploratore</h5>
+                            <p class="card-text">Viaggia in un mondo dove la sopravvivenza è tutto. Ascolta la natura,
+                                assapora il rischio ed il pericolo. Sii preda e diventa cacciatore. Un film di Pippo
+                                Pasticcio.</p>
+                            <a href="paginadiesempio.html" class="btn btn-primary">Vai al film</a>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="card">
+                        <img src="immagini/poster-film2.png" class="card-img-top" alt="La Spia">
+                        <div class="card-body">
+                            <h5 class="card-title">La Spia</h5>
+                            <p class="card-text">Nuove tecnologie ci spiano ogni giorno. Ci registrano e nessuno si puòò
+                                più nascondere. Pippo Calippo cerca l'invisibilità.. E la trova. Ma riuscirà a
+                                mantenerla? Un Film di Masco Poster.</p>
+                            <a href="#" class="btn btn-primary">Vai al film</a>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="card">
+                        <img src="immagini/posterfilm3.png" class="card-img-top" alt="Immgagine" title="Titolo3">
+                        <div class="card-body">
+                            <h5 class="card-title">Il Templio sul Fiume</h5>
+                            <p class="card-text">Insieme a Pippo Calippo, scopri i luoghi di culto del Giappone!
+                                Avvicinati alla cultura Nipponica e trova la tua strada per il Templio sul Fiume, il
+                                luogo dove tutto sembra appartenerti.</p>
+                            <a href="#" class="btn btn-primary">Vai al film</a>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="card">
+                        <img src="immagini/poster-film5.png" class="card-img-top" alt="Immgagine" title="Tip e Tap">
+                        <div class="card-body">
+                            <h5 class="card-title">TIP E TAP</h5>
+                            <p class="card-text">Cosa succede quando una strega cattiva decide di rovinare l'ora di
+                                gioco di Tip e Tap? Avventure, misteri e tanto divertimento.
+                                Riusciranno a battere la Strega?
+                            </p>
+                            <a href="#" class="btn btn-primary">Vai al film</a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="popolariSuCodeX">
+            <div class="container-fluid my-4">
+                <h3 class="text-white mb-3">Popolari su CodeX</h3>
+                <div class="d-flex flex-row flex-nowrap overflow-auto movie-row">
+
+                    <div class="movie-card">
+                        <div class="card bg-dark text-white border-0">
+                            <img src="immagini/poster-film1.png" class="card-img-top" alt="Titolo Film">
+                            <div class="card-body p-0 pt-2">
+                                <p class="card-text">Titolo del Film/Serie Tv</p>
+                            </div>
+                            <button class="play-btn" style="font-size: 16px;"><i
+                                    class="fa fa-play"></i><span>Riproduci</span></button>
+                            <div class="extra-info">
+                                2024 • Avventura <br>
+                                Voto: 4,4/5
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="movie-card">
+                        <div class="card bg-dark text-white border-0">
+                            <img src="immagini/poster-film2.png" class="card-img-top" alt="Titolo Film">
+                            <div class="card-body p-0 pt-2">
+                                <p class="card-text">La Spia</p>
+                            </div>
+                            <button class="play-btn" style="font-size: 16px;"><i
+                                    class="fa fa-play"></i><span>Riproduci</span></button>
+                            <div class="extra-info">
+                                2025 • Azione <br>
+                                Voto: 4,9/5
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="card bg-dark text-white border-0">
+                            <img src="immagini/posterfilm3.png" class="card-img-top" alt="Titolo Film">
+                            <div class="card-body p-0 pt-2">
+                                <p class="card-text">Il Tempio sul Fiume</p>
+                            </div>
+                            <button class="play-btn" style="font-size: 16px;"><i
+                                    class="fa fa-play"></i><span>Riproduci</span></button>
+                            <div class="extra-info">
+                                2016 • Drammatico <br>
+                                Voto: 5/5
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="card bg-dark text-white border-0">
+                            <img src="immagini/poster-film4.png" class="card-img-top" alt="Titolo Film">
+                            <div class="card-body p-0 pt-2">
+                                <p class="card-text">Cactus Assassini</p>
+                            </div>
+                            <button class="play-btn" style="font-size: 16px;"><i
+                                    class="fa fa-play"></i><span>Riproduci</span></button>
+                            <div class="extra-info">
+                                2009 • Horror <br>
+                                Voto: 3,9/5
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="card bg-dark text-white border-0">
+                            <img src="immagini/poster-film5.png" class="card-img-top" alt="Titolo Film">
+                            <div class="card-body p-0 pt-2">
+                                <p class="card-text">Le avventure di Tip e Tap</p>
+                            </div>
+                            <button class="play-btn" style="font-size: 16px;"><i
+                                    class="fa fa-play"></i><span>Riproduci</span></button>
+                            <div class="extra-info">
+                                2024 • Cartone <br>
+                                Voto: 4/5
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="card bg-dark text-white border-0">
+                            <img src="immagini/filmtot.png" class="card-img-top" alt="Titolo Film">
+                            <div class="card-body p-0 pt-2">
+                                <p class="card-text">Titolo del Film/Serie Tv</p>
+                            </div>
+                            <button class="play-btn" style="font-size: 16px;"><i
+                                    class="fa fa-play"></i><span>Riproduci</span></button>
+                            <div class="extra-info">
+                                2024 • Azione <br>
+                                Voto: /5
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="card bg-dark text-white border-0">
+                            <img src="immagini/filmtot.png" class="card-img-top" alt="Titolo Film">
+                            <div class="card-body p-0 pt-2">
+                                <p class="card-text">Titolo del Film/Serie Tv</p>
+                            </div>
+                            <button class="play-btn" style="font-size: 16px;"><i
+                                    class="fa fa-play"></i><span>Riproduci</span></button>
+                            <div class="extra-info">
+                                2024 • Azione <br>
+                                Voto: /5
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="card bg-dark text-white border-0">
+                            <img src="immagini/filmtot.png" class="card-img-top" alt="Titolo Film">
+                            <div class="card-body p-0 pt-2">
+                                <p class="card-text">Titolo del Film/Serie Tv</p>
+                            </div>
+                            <button class="play-btn" style="font-size: 16px;"><i
+                                    class="fa fa-play"></i><span>Riproduci</span></button>
+                            <div class="extra-info">
+                                2024 • Azione <br>
+                                Voto: /5
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="card bg-dark text-white border-0">
+                            <img src="immagini/filmtot.png" class="card-img-top" alt="Titolo Film">
+                            <div class="card-body p-0 pt-2">
+                                <p class="card-text">Titolo del Film/Serie Tv</p>
+                            </div>
+                            <button class="play-btn" style="font-size: 16px;"><i
+                                    class="fa fa-play"></i><span>Riproduci</span></button>
+                            <div class="extra-info">
+                                2024 • Azione <br>
+                                Voto: /5
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+
+        <section id="preferenzeUtente">
+            <div class="container-fluid my-6">
+                <h3 class="text-white mb-3">In base alle tue preferenze...</h3>
+                <div class="d-flex flex-row flex-nowrap overflow-auto movie-row">
+
+                    <div class="movie-card">
+                        <div class="card bg-dark text-white border-0">
+                            <img src="immagini/filmtot.png" class="card-img-top" alt="Titolo Film">
+                            <div class="card-body p-0 pt-2">
+                                <p class="card-text">Titolo del Film/Serie Tv</p>
+                            </div>
+                            <button class="play-btn" style="font-size: 16px;"><i
+                                    class="fa fa-play"></i><span>Riproduci</span></button>
+                            <div class="extra-info">
+                                2024 • Azione <br>
+                                Voto: /5
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="movie-card">
+                        <div class="card bg-dark text-white border-0">
+                            <img src="immagini/filmtot.png" class="card-img-top" alt="Titolo Film">
+                            <div class="card-body p-0 pt-2">
+                                <p class="card-text">Titolo del Film/Serie Tv</p>
+                            </div>
+                            <button class="play-btn" style="font-size: 16px;"><i
+                                    class="fa fa-play"></i><span>Riproduci</span></button>
+                            <div class="extra-info">
+                                2024 • Azione <br>
+                                Voto: /5
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="card bg-dark text-white border-0">
+                            <img src="immagini/filmtot.png" class="card-img-top" alt="Titolo Film">
+                            <div class="card-body p-0 pt-2">
+                                <p class="card-text">Titolo del Film/Serie Tv</p>
+                            </div>
+                            <button class="play-btn" style="font-size: 16px;"><i
+                                    class="fa fa-play"></i><span>Riproduci</span></button>
+                            <div class="extra-info">
+                                2024 • Azione <br>
+                                Voto: /5
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="card bg-dark text-white border-0">
+                            <img src="immagini/filmtot.png" class="card-img-top" alt="Titolo Film">
+                            <div class="card-body p-0 pt-2">
+                                <p class="card-text">Titolo del Film/Serie Tv</p>
+                            </div>
+                            <button class="play-btn" style="font-size: 16px;"><i
+                                    class="fa fa-play"></i><span>Riproduci</span></button>
+                            <div class="extra-info">
+                                2024 • Azione <br>
+                                Voto: /5
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="card bg-dark text-white border-0">
+                            <img src="immagini/filmtot.png" class="card-img-top" alt="Titolo Film">
+                            <div class="card-body p-0 pt-2">
+                                <p class="card-text">Titolo del Film/Serie Tv</p>
+                            </div>
+                            <button class="play-btn" style="font-size: 16px;"><i
+                                    class="fa fa-play"></i><span>Riproduci</span></button>
+                            <div class="extra-info">
+                                2024 • Azione <br>
+                                Voto: /5
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="card bg-dark text-white border-0">
+                            <img src="immagini/filmtot.png" class="card-img-top" alt="Titolo Film">
+                            <div class="card-body p-0 pt-2">
+                                <p class="card-text">Titolo del Film/Serie Tv</p>
+                            </div>
+                            <button class="play-btn" style="font-size: 16px;"><i
+                                    class="fa fa-play"></i><span>Riproduci</span></button>
+                            <div class="extra-info">
+                                2024 • Azione <br>
+                                Voto: /5
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="card bg-dark text-white border-0">
+                            <img src="immagini/filmtot.png" class="card-img-top" alt="Titolo Film">
+                            <div class="card-body p-0 pt-2">
+                                <p class="card-text">Titolo del Film/Serie Tv</p>
+                            </div>
+                            <button class="play-btn" style="font-size: 16px;"><i
+                                    class="fa fa-play"></i><span>Riproduci</span></button>
+                            <div class="extra-info">
+                                2024 • Azione <br>
+                                Voto: /5
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="card bg-dark text-white border-0">
+                            <img src="immagini/filmtot.png" class="card-img-top" alt="Titolo Film">
+                            <div class="card-body p-0 pt-2">
+                                <p class="card-text">Titolo del Film/Serie Tv</p>
+                            </div>
+                            <button class="play-btn" style="font-size: 16px;"><i
+                                    class="fa fa-play"></i><span>Riproduci</span></button>
+                            <div class="extra-info">
+                                2024 • Azione <br>
+                                Voto: /5
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="card bg-dark text-white border-0">
+                            <img src="immagini/filmtot.png" class="card-img-top" alt="Titolo Film">
+                            <div class="card-body p-0 pt-2">
+                                <p class="card-text">Titolo del Film/Serie Tv</p>
+                            </div>
+                            <button class="play-btn" style="font-size: 16px;"><i
+                                    class="fa fa-play"></i><span>Riproduci</span></button>
+                            <div class="extra-info">
+                                2024 • Azione <br>
+                                Voto: /5
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white text-center py-3 mt-auto">
+        <div class="container">
+            <div class="row">
+                <div class="col">F.A.Q<br>Privacy<br>Termini<br>Cookies</div>
+                <div class="col">Contattaci<br>Lavora con noi<br>Info su CodeX</div>
+                <div class="col">
+                    Seguici:<br>
+                    <i style="font-size:24px" class="fa">&#xf09a;</i> Facebook<br>
+                    <i style="font-size:24px" class="fa">&#xf099;</i> Twitter<br>
+                    <i style="font-size:24px" class="fa">&#xf16d;</i> Instagram<br>
+
+                </div>
+            </div>
+            <p class="mt-2">© 2025 CodeX. Tutti i diritti riservati.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,64 @@
+html,
+body {
+    height: 100%;
+    background-color: #565555;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+//Bottoni
+.btn-primary {
+    background: #ff4fa3;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+
+    &:hover {
+        background: #e0438f;
+        color: white;
+    }
+
+}
+
+#wrapper {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-image: url("../immagini/index.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+// Logo
+.logo-codex {
+    max-width: 120px;
+    height: auto;
+}
+
+// Footer push
+.push,
+.footer {
+    height: 30px;
+}
+
+footer {
+    background-color: #212121;
+    color: white;
+
+    a {
+        color: white;
+        text-decoration: none;
+
+        &:hover {
+            text-decoration: underline;
+        }
+    }
+}
+
+#row,
+.row {
+    color: #929090;
+}

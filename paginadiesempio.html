@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>CodeX-Home</title>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+        integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+        crossorigin="anonymous"></script>
+    <!--CSS-->
+    <link rel="stylesheet" href="css/main.min.css">
+    <link rel="stylesheet" href="css/detailedpage.min.css">
+    <link rel="stylesheet" href="css/cards.min.css">
+    <!--FONT AWESOME-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+
+</head>
+
+<body>
+    <header class="bg-dark">
+        <nav class="navbar navbar-expand-lg bg-dark navbar-dark">
+            <div class="container-fluid">
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarTogglerDemo01">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarTogglerDemo01">
+
+                    <a class="navbar-brand" href="#">
+                        <img src="immagini/logocode.png" alt="Logo" width="160" class="d-inline-block align-text-top">
+                    </a>
+
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="home.html">Pagina Iniziale</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Film</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Serie TV</a>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                                Categorie
+                            </a>
+                            <ul class="dropdown-menu dropdown-menu-dark">
+                                <li><a class="dropdown-item" href="#">Horror</a></li>
+                                <li><a class="dropdown-item" href="#">Fantasy</a></li>
+                                <li><a class="dropdown-item" href="#">Fantascienza</a></li>
+                                <li><a class="dropdown-item" href="#">Drammatico</a></li>
+                                <li><a class="dropdown-item" href="#">Comico</a></li>
+                                <li><a class="dropdown-item" href="#">Documentario</a></li>
+                                <li><a class="dropdown-item" href="#">Animazione</a></li>
+                            </ul>
+                        </li>
+
+                    </ul>
+
+                    <ul class="navbar-nav">
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                style="font-size: 24px;">
+                                <i class="fa fa-user"></i> Profilo
+                            </a>
+                            <ul class="dropdown-menu dropdown-menu-end dropdown-menu-dark">
+                                <li><a class="dropdown-item" href="#">Dati Personali</a></li>
+                                <li><a class="dropdown-item" href="#">Modifica Password</a></li>
+                                <li><a class="dropdown-item" href="#">Crediti</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+
+                </div>
+            </div>
+        </nav>
+
+    </header>
+    <main>
+        <section id="immaginelocandina" class="position-relative">
+
+            <img src="immagini/film1.jpeg" class="locandina-bg" alt="film1">
+
+            <div class="container-fluid p-0 m-0">
+                <div class="content-wrapper">
+
+                    <div class="textolocandina my-4">
+
+                        <h1 class="title">L'esploratore</h1>
+                        <p class="desc">Mark Buffolo intraprende un'avventura tra boschi, fiumi e paesaggi mozzafiato,
+                            per ritrovare ciò che ha perso!</p>
+
+                        <p class="info">Interpreti:</p>
+                        <p>Ciccio Pasticcio</p>
+                        <p class="info">Regista:</p>
+                        <p>Pippo Pasticcio</p>
+                        <p class="info">Genere:</p>
+                        <p>Avventura</p>
+                        <p class="info">Anno di Produzione:</p>
+                        <p>2024</p>
+
+                        <div class="buttons-row">
+                            <button class="btn btn-play" style="font-size: 18px;"><i
+                                    class="fa fa-play"></i>Riproduci</button>
+                            <button class="btn btn-modify" style="font-size: 18px;"><i
+                                    class="fa fa-gear"></i>Modifica</button>
+                            <button class="btn btn-delete" style="font-size: 18px;"><i
+                                    class="fa fa-trash-o"></i>Elimina</button>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="left-dark-gradient"></div>
+
+        </section>
+
+        <section id="popolariSuCodeX">
+            <div class="container-fluid my-4">
+                <h3 class="text-white mb-3">Popolari su CodeX</h3>
+                <div class="d-flex flex-row flex-nowrap overflow-auto movie-row">
+
+                    <div class="movie-card">
+                        <div class="card bg-dark text-white border-0">
+                            <img src="immagini/poster-film1.png" class="card-img-top" alt="Titolo Film">
+                            <div class="card-body p-0 pt-2">
+                                <p class="card-text">Titolo del Film/Serie Tv</p>
+                            </div>
+                            <button class="play-btn" style="font-size: 16px;"><i
+                                    class="fa fa-play"></i><span>Riproduci</span></button>
+                            <div class="extra-info">
+                                2024 • Avventura <br>
+                                Voto: 4,4/5
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="movie-card">
+                        <div class="card bg-dark text-white border-0">
+                            <img src="immagini/poster-film2.png" class="card-img-top" alt="Titolo Film">
+                            <div class="card-body p-0 pt-2">
+                                <p class="card-text">La Spia</p>
+                            </div>
+                            <button class="play-btn" style="font-size: 16px;"><i
+                                    class="fa fa-play"></i><span>Riproduci</span></button>
+                            <div class="extra-info">
+                                2025 • Azione <br>
+                                Voto: 4,9/5
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="card bg-dark text-white border-0">
+                            <img src="immagini/posterfilm3.png" class="card-img-top" alt="Titolo Film">
+                            <div class="card-body p-0 pt-2">
+                                <p class="card-text">Il Tempio sul Fiume</p>
+                            </div>
+                            <button class="play-btn" style="font-size: 16px;"><i
+                                    class="fa fa-play"></i><span>Riproduci</span></button>
+                            <div class="extra-info">
+                                2016 • Drammatico <br>
+                                Voto: 5/5
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="card bg-dark text-white border-0">
+                            <img src="immagini/poster-film4.png" class="card-img-top" alt="Titolo Film">
+                            <div class="card-body p-0 pt-2">
+                                <p class="card-text">Cactus Assassini</p>
+                            </div>
+                            <button class="play-btn" style="font-size: 16px;"><i
+                                    class="fa fa-play"></i><span>Riproduci</span></button>
+                            <div class="extra-info">
+                                2009 • Horror <br>
+                                Voto: 3,9/5
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="card bg-dark text-white border-0">
+                            <img src="immagini/poster-film5.png" class="card-img-top" alt="Titolo Film">
+                            <div class="card-body p-0 pt-2">
+                                <p class="card-text">Le avventure di Tip e Tap</p>
+                            </div>
+                            <button class="play-btn" style="font-size: 16px;"><i
+                                    class="fa fa-play"></i><span>Riproduci</span></button>
+                            <div class="extra-info">
+                                2024 • Cartone <br>
+                                Voto: 4/5
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="card bg-dark text-white border-0">
+                            <img src="immagini/filmtot.png" class="card-img-top" alt="Titolo Film">
+                            <div class="card-body p-0 pt-2">
+                                <p class="card-text">Titolo del Film/Serie Tv</p>
+                            </div>
+                            <button class="play-btn" style="font-size: 16px;"><i
+                                    class="fa fa-play"></i><span>Riproduci</span></button>
+                            <div class="extra-info">
+                                2024 • Azione <br>
+                                Voto: /5
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="card bg-dark text-white border-0">
+                            <img src="immagini/filmtot.png" class="card-img-top" alt="Titolo Film">
+                            <div class="card-body p-0 pt-2">
+                                <p class="card-text">Titolo del Film/Serie Tv</p>
+                            </div>
+                            <button class="play-btn" style="font-size: 16px;"><i
+                                    class="fa fa-play"></i><span>Riproduci</span></button>
+                            <div class="extra-info">
+                                2024 • Azione <br>
+                                Voto: /5
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="card bg-dark text-white border-0">
+                            <img src="immagini/filmtot.png" class="card-img-top" alt="Titolo Film">
+                            <div class="card-body p-0 pt-2">
+                                <p class="card-text">Titolo del Film/Serie Tv</p>
+                            </div>
+                            <button class="play-btn" style="font-size: 16px;"><i
+                                    class="fa fa-play"></i><span>Riproduci</span></button>
+                            <div class="extra-info">
+                                2024 • Azione <br>
+                                Voto: /5
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="card bg-dark text-white border-0">
+                            <img src="immagini/filmtot.png" class="card-img-top" alt="Titolo Film">
+                            <div class="card-body p-0 pt-2">
+                                <p class="card-text">Titolo del Film/Serie Tv</p>
+                            </div>
+                            <button class="play-btn" style="font-size: 16px;"><i
+                                    class="fa fa-play"></i><span>Riproduci</span></button>
+                            <div class="extra-info">
+                                2024 • Azione <br>
+                                Voto: /5
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+
+        <section id="potrebbePiacerti">
+            <div class="container-fluid my-6">
+                <h3 class="text-white mb-3">Potrebbe piacerti..</h3>
+                <div class="d-flex flex-row flex-nowrap overflow-auto movie-row">
+
+                    <div class="movie-card">
+                        <div class="card bg-dark text-white border-0">
+                            <img src="immagini/filmtot.png" class="card-img-top" alt="Titolo Film">
+                            <div class="card-body p-0 pt-2">
+                                <p class="card-text">Titolo del Film/Serie Tv</p>
+                            </div>
+                            <button class="play-btn" style="font-size: 16px;"><i
+                                    class="fa fa-play"></i><span>Riproduci</span></button>
+                            <div class="extra-info">
+                                2024 • Azione <br>
+                                Voto: /5
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="movie-card">
+                        <div class="card bg-dark text-white border-0">
+                            <img src="immagini/filmtot.png" class="card-img-top" alt="Titolo Film">
+                            <div class="card-body p-0 pt-2">
+                                <p class="card-text">Titolo del Film/Serie Tv</p>
+                            </div>
+                            <button class="play-btn" style="font-size: 16px;"><i
+                                    class="fa fa-play"></i><span>Riproduci</span></button>
+                            <div class="extra-info">
+                                2024 • Azione <br>
+                                Voto: /5
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="card bg-dark text-white border-0">
+                            <img src="immagini/filmtot.png" class="card-img-top" alt="Titolo Film">
+                            <div class="card-body p-0 pt-2">
+                                <p class="card-text">Titolo del Film/Serie Tv</p>
+                            </div>
+                            <button class="play-btn" style="font-size: 16px;"><i
+                                    class="fa fa-play"></i><span>Riproduci</span></button>
+                            <div class="extra-info">
+                                2024 • Azione <br>
+                                Voto: /5
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="card bg-dark text-white border-0">
+                            <img src="immagini/filmtot.png" class="card-img-top" alt="Titolo Film">
+                            <div class="card-body p-0 pt-2">
+                                <p class="card-text">Titolo del Film/Serie Tv</p>
+                            </div>
+                            <button class="play-btn" style="font-size: 16px;"><i
+                                    class="fa fa-play"></i><span>Riproduci</span></button>
+                            <div class="extra-info">
+                                2024 • Azione <br>
+                                Voto: /5
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="card bg-dark text-white border-0">
+                            <img src="immagini/filmtot.png" class="card-img-top" alt="Titolo Film">
+                            <div class="card-body p-0 pt-2">
+                                <p class="card-text">Titolo del Film/Serie Tv</p>
+                            </div>
+                            <button class="play-btn" style="font-size: 16px;"><i
+                                    class="fa fa-play"></i><span>Riproduci</span></button>
+                            <div class="extra-info">
+                                2024 • Azione <br>
+                                Voto: /5
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="card bg-dark text-white border-0">
+                            <img src="immagini/filmtot.png" class="card-img-top" alt="Titolo Film">
+                            <div class="card-body p-0 pt-2">
+                                <p class="card-text">Titolo del Film/Serie Tv</p>
+                            </div>
+                            <button class="play-btn" style="font-size: 16px;"><i
+                                    class="fa fa-play"></i><span>Riproduci</span></button>
+                            <div class="extra-info">
+                                2024 • Azione <br>
+                                Voto: /5
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="card bg-dark text-white border-0">
+                            <img src="immagini/filmtot.png" class="card-img-top" alt="Titolo Film">
+                            <div class="card-body p-0 pt-2">
+                                <p class="card-text">Titolo del Film/Serie Tv</p>
+                            </div>
+                            <button class="play-btn" style="font-size: 16px;"><i
+                                    class="fa fa-play"></i><span>Riproduci</span></button>
+                            <div class="extra-info">
+                                2024 • Azione <br>
+                                Voto: /5
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="card bg-dark text-white border-0">
+                            <img src="immagini/filmtot.png" class="card-img-top" alt="Titolo Film">
+                            <div class="card-body p-0 pt-2">
+                                <p class="card-text">Titolo del Film/Serie Tv</p>
+                            </div>
+                            <button class="play-btn" style="font-size: 16px;"><i
+                                    class="fa fa-play"></i><span>Riproduci</span></button>
+                            <div class="extra-info">
+                                2024 • Azione <br>
+                                Voto: /5
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movie-card">
+                        <div class="card bg-dark text-white border-0">
+                            <img src="immagini/filmtot.png" class="card-img-top" alt="Titolo Film">
+                            <div class="card-body p-0 pt-2">
+                                <p class="card-text">Titolo del Film/Serie Tv</p>
+                            </div>
+                            <button class="play-btn" style="font-size: 16px;"><i
+                                    class="fa fa-play"></i><span>Riproduci</span></button>
+                            <div class="extra-info">
+                                2024 • Azione <br>
+                                Voto: /5
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white text-center py-3 mt-auto">
+        <div class="container">
+            <div class="row">
+                <div class="col">F.A.Q<br>Privacy<br>Termini<br>Cookies</div>
+                <div class="col">Contattaci<br>Lavora con noi<br>Info su CodeX</div>
+                <div class="col">
+                    Seguici:<br>
+                    <i style="font-size:24px" class="fa">&#xf09a;</i> Facebook<br>
+                    <i style="font-size:24px" class="fa">&#xf099;</i> Twitter<br>
+                    <i style="font-size:24px" class="fa">&#xf16d;</i> Instagram<br>
+
+                </div>
+            </div>
+            <p class="mt-2">© 2025 CodeX. Tutti i diritti riservati.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

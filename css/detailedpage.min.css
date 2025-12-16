@@ -1,0 +1,190 @@
+#immaginelocandina {
+    width: 100%;
+    min-height: 500px;
+    position: relative;
+    overflow: hidden;
+    box-sizing: border-box
+}
+
+#immaginelocandina .locandina-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    -o-object-fit: cover;
+    object-fit: cover;
+    -o-object-position: center;
+    object-position: center;
+    z-index: 1
+}
+
+#immaginelocandina .left-dark-gradient {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.95) 0%, rgba(0, 0, 0, 0.95) 30%, rgba(0, 0, 0, 0.6) 55%, rgba(0, 0, 0, 0.2) 75%, rgba(0, 0, 0, 0) 100%)
+}
+
+#immaginelocandina .content-wrapper {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    width: 100%;
+    z-index: 3;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding-left: 3rem;
+    box-sizing: border-box
+}
+
+#immaginelocandina .textolocandina {
+    width: 60%;
+    max-width: 800px;
+    color: #fff;
+    box-sizing: border-box
+}
+
+#immaginelocandina .textolocandina .title {
+    font-size: clamp(1.8rem, 4vw, 3rem);
+    font-weight: 700;
+    line-height: 1.05;
+    margin: 0 0 .5rem 0
+}
+
+#immaginelocandina .textolocandina .desc {
+    font-size: clamp(1rem, 2vw, 1.3rem);
+    margin-bottom: 1rem
+}
+
+#immaginelocandina .textolocandina .info {
+    font-size: clamp(.9rem, 1.8vw, 1.1rem);
+    color: #ff66b2;
+    margin-bottom: .6rem
+}
+
+#immaginelocandina .textolocandina .buttons-row {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.2rem;
+    align-items: center;
+    flex-wrap: nowrap
+}
+
+#immaginelocandina .textolocandina .buttons-row .btn {
+    padding: clamp(8px, 1.5vw, 12px) clamp(14px, 2vw, 20px);
+    font-size: clamp(.9rem, 1.8vw, 1.1rem);
+    font-weight: 600;
+    border-radius: 6px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    border: none;
+    cursor: pointer;
+    max-width: 280px;
+    white-space: nowrap
+}
+
+#immaginelocandina .textolocandina .buttons-row .btn-play {
+    background: #ff4fa3;
+    color: #fff
+}
+
+#immaginelocandina .textolocandina .buttons-row .btn-modify,
+#immaginelocandina .textolocandina .buttons-row .btn-delete {
+    background: #e6e6e6;
+    border: 2px solid #ffd000;
+    color: #000
+}
+
+@media(max-width: 992px) {
+    #immaginelocandina {
+        min-height: auto;
+        padding: 2rem 0
+    }
+
+    #immaginelocandina .content-wrapper {
+        position: relative;
+        top: auto;
+        left: auto;
+        transform: none;
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+        display: block;
+        width: 100%;
+        box-sizing: border-box
+    }
+
+    #immaginelocandina .textolocandina {
+        width: 100%;
+        max-width: 100%
+    }
+
+    #immaginelocandina .textolocandina .title {
+        font-size: 2rem
+    }
+
+    #immaginelocandina .textolocandina .desc {
+        font-size: 1rem
+    }
+
+    #immaginelocandina .textolocandina .info {
+        font-size: .95rem
+    }
+
+    #immaginelocandina .textolocandina .buttons-row {
+        flex-wrap: wrap;
+        gap: .8rem
+    }
+
+    #immaginelocandina .textolocandina .buttons-row .btn {
+        font-size: 1rem;
+        padding: 10px 14px;
+        flex: 1 1 auto;
+        max-width: 240px
+    }
+}
+
+@media(max-width: 576px) {
+    #immaginelocandina {
+        min-height: auto;
+        padding: 1.25rem 0
+    }
+
+    #immaginelocandina .content-wrapper {
+        position: relative;
+        top: auto;
+        left: auto;
+        transform: none;
+        display: block;
+        padding: 0 1rem;
+        width: 100%;
+        z-index: 3;
+        box-sizing: border-box;
+        text-align: left
+    }
+
+    #immaginelocandina .textolocandina {
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+        text-align: left;
+        padding-top: .5rem;
+        box-sizing: border-box
+    }
+
+    #immaginelocandina .textolocandina .buttons-row {
+        flex-direction: column;
+        gap: .6rem;
+        margin-top: .8rem;
+        align-items: flex-start;
+        justify-content: flex-start
+    }
+
+    #immaginelocandina .textolocandina .buttons-row .btn {
+        width: auto;
+        max-width: 280px;
+        padding: 10px 16px
+    }
+}
